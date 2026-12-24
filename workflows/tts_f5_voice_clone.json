@@ -1,0 +1,21 @@
+{
+  "1": {
+    "class_type": "F5TTSAudio",
+    "inputs": {
+      "sample": "ref_voice.wav",
+      "speech": "Hello, welcome to Vibe Multimedia Maker.",
+      "seed": 42,
+      "model": "F5v1",
+      "vocoder": "vocos",
+      "speed": 1.0,
+      "model_type": "F5-TTS"
+    }
+  },
+  "10": {
+    "class_type": "SaveAudio",
+    "inputs": {
+      "filename_prefix": "vibe_tts",
+      "audio": ["1", 0]
+    }
+  }
+}

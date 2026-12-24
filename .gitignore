@@ -1,0 +1,31 @@
+# Secrets & ephemeral tunnel URLs
+.env
+.env.local
+
+# Generated media & reports
+outputs/*
+!outputs/.gitkeep
+output/*
+!output/.gitkeep
+
+# Local cache & SQLite WAL databases
+cache/
+*.db
+*.db-wal
+*.db-shm
+
+# Scratch & temp files
+temp/
+tmp/
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & editor
+.DS_Store
+Thumbs.db

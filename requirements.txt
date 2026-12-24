@@ -1,0 +1,7 @@
+# Core harness and CLI tools run out-of-the-box on Python 3.10+ stdlib + FFmpeg 6.0+.
+# The packages below are optional enhancements and are NOT required for core operation.
+
+Pillow>=10.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+websocket-client>=1.7.0
